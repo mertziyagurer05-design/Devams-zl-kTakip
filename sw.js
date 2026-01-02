@@ -1,0 +1,1 @@
+self.addEventListener('install', event => { console.log("Service Worker: Kuruldu"); }); self.addEventListener('fetch', event => { // Burada offline cache mantığı eklenebilir });

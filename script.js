@@ -1,0 +1,1 @@
+function selamVer() { alert("Ana ekrana eklenebilir uygulamama hoş geldin!"); } // Service Worker kaydı if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js') .then(() => console.log("Service Worker yüklendi")) .catch(err => console.error("SW hatası:", err)); }
